@@ -1,0 +1,19 @@
+{
+  "contacts": [
+    {
+      "name": "Example Contact",
+      "number": "+1234567890",
+      "description": "Example whitelisted contact - replace with your actual contacts"
+    },
+    {
+      "name": "Family Member",
+      "number": "+1987654321",
+      "description": "Family member who should always be able to reach you"
+    },
+    {
+      "name": "Close Friend",
+      "number": "+1555123456",
+      "description": "Close friend with direct access"
+    }
+  ]
+}
